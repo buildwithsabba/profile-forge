@@ -1,15 +1,15 @@
 {
  "user": "buildwithsabba",
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "range": {
   "from": "2025-11-30",
-  "to": "2026-11-29"
+  "to": "2026-11-30"
  },
  "stats": {
-  "total": 727,
-  "active_days": 87,
-  "current_streak": 76,
-  "longest_streak": 76,
+  "total": 732,
+  "active_days": 89,
+  "current_streak": 78,
+  "longest_streak": 78,
   "best_day": {
    "date": "2026-10-04",
    "count": 37
@@ -29,7 +29,7 @@
   "2026-08": 29,
   "2026-09": 239,
   "2026-10": 318,
-  "2026-11": 141
+  "2026-11": 146
  },
  "days": [
   {
@@ -1854,8 +1854,13 @@
   },
   {
    "date": "2026-11-29",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 4
+  },
+  {
+   "date": "2026-11-30",
+   "level": 1,
+   "count": 1
   }
  ]
 }
